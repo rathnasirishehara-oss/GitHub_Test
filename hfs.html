@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Bootstrap Website</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Owl Carousel CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"/>
+<style>
+footer{
+    margin-top:10px;
+background:#212529;
+color:white;
+padding:20px;
+text-align:center;
+}
+.owl-carousel .item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.owl-nav button {
+  background: #212529;
+  color: white;
+  border-radius: 50%;
+  padding: 5px 10px;
+}
+.btn{
+  display:inline-block;
+  padding:8px 18px;
+  background:#28a745;   /* button color */
+  color:white;
+  text-decoration:none;
+  border-radius:5px;
+  margin-top:10px;
+}
+
+.btn:hover{
+  background:#1e7e34;   /* hover color */
+}
+
+ .row > .column {
+  padding: 0 8px;
+}
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Create four equal columns that floats next to eachother */
+.column {
+  float: left;
+  width: 25%;
+}
+
+</style>
+
+</head>
+<body>
+
+
+<!-- ================= HEADER / NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container">
+
+<a class="navbar-brand" href="#">MySite</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link active" href="hfs.html">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="about.html">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="service.html">Services</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="contact.html">Contact</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="gallery.html">Gallery</a>
+</li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+
+<!-- ================= SLIDER ================= -->
+
+<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+
+<div class="carousel-inner">
+
+<div class="carousel-item active">
+<img src="food.jpg?1" class="d-block w-100">
+</div>
+
+<div class="carousel-item">
+<img src="https://picsum.photos/1200/500?2" class="d-block w-100">
+</div>
+
+<div class="carousel-item">
+<img src="https://picsum.photos/1200/500?3" class="d-block w-100">
+</div>
+
+</div>
+</div>
+
+
+<button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+
+</div>
+
+
+<!-- ================= CONTENT ================= -->
+
+<div class="container mt-5">
+  <div class="row">
+    <!-- Left Column -->
+    <div class="col-md-12">
+      <h1>ABOUT US</h1>
+      <p>What We Are</p>
+    </div>
+    </div>
+  </div>
+
+
+<!-- ================= GALLERY ================= -->
+<h1 class="text-center mt-5">Gallery</h1>
+
+<<div class="owl-carousel owl-theme mt-4">
+
+  <div class="item text-center">
+    <img src="https://picsum.photos/400/300?1" alt="Gallery 1">
+    <h5>Diagrams</h5>
+    <p>Visual representations such as flowcharts, system diagrams, and UML diagrams used to explain system structures and workflows.</p>
+    <a href="diagrams.html" class="btn btn-primary">View More</a>
+  </div>
+
+  <div class="item text-center">
+    <img src="https://picsum.photos/400/300?2" alt="Gallery 2">
+    <h5>Databases</h5>
+    <p>Structured data storage systems designed using tools like MySQL to manage, organize, and retrieve information efficiently.</p>
+    <a href="databases.html" class="btn btn-primary">View More</a>
+  </div>
+
+  <div class="item text-center">
+    <img src="https://picsum.photos/400/300?3" alt="Gallery 3">
+    <h5>Web Development</h5>
+    <p>Design and development of responsive websites using modern technologies such as HTML, CSS, JavaScript, and frameworks.</p>
+    <a href="web-development.html" class="btn btn-primary">View More</a>
+  </div>
+
+  <div class="item text-center">
+    <img src="https://picsum.photos/400/300?4" alt="Gallery 4">
+    <h5>Graphic</h5>
+    <p>Creative digital designs including banners, posters, social media graphics, and other visual communication materials.</p>
+    <a href="graphic.html" class="btn btn-primary">View More</a>
+  </div>
+
+  <div class="item text-center">
+    <img src="https://picsum.photos/400/300?5" alt="Gallery 5">
+    <h5>Logos</h5>
+    <p>Unique and professional logo designs created to represent brands, businesses, and personal identities.</p>
+    <a href="logos.html" class="btn btn-primary">View More</a>
+  </div>
+  
+
+</div>
+
+
+
+    
+
+<!-- jQuery (required for Owl Carousel) -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Owl Carousel JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+<!-- Initialize Owl Carousel -->
+<script>
+  $(document).ready(function(){
+    $(".owl-carousel").owlCarousel({
+      loop:true,
+      margin:10,
+      nav:true,
+      autoplay:true,
+      autoplayTimeout:2000,
+      responsive:{
+        0:{ items:1 },
+        600:{ items:2 },
+        1000:{ items:3 }
+      }
+    });
+  });
+</script>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="bg-dark text-white pt-4">
+
+<div class="container">
+<div class="row">
+
+<!-- Column 1 -->
+<div class="col-md-3">
+<h5 align="left">Contact</h5>
+<h6 align="left">Mellagala, Kahagalla, Thuntota</h6>
+<h6 align="left">Email:rathnasirishehara@gmail.com</h6>
+<h6 align="left">Mobile: 076-7781485</h6>
+</div>
+
+<div class="col-md-3">
+<h5 align="left">Quick Links</h5>
+<h6 align="left"><a href="hfs.html">Home</a></h6>
+<h6 align="left"><a href="about.html">About</a></h6>
+</div>
+
+<div class="col-md-3">
+    <h5 align="left">Gallery</h5>
+<img src="web1.jpg" width="200"align="left">
+</div>
+
+<div class="col-md-3">
+<h5 align="left">Services</h5>
+<h6 align="left">Publish News</h6>
+<h6 align="left">Magazine content</h6>
+</div>
+
+</footer>
+
+
+
+<!-- Bootstrap JS -->
+
+</body>
+</html>
